@@ -1,5 +1,7 @@
 # 🔋 Motorola IMPRES Battery Reader / Programmer (ESP32)
 
+[☕ Пригостити автора кавою · Buy the author a coffee](https://ko-fi.com/romanbarakov)
+
 Пристрій на **ESP32** для **зчитування, аналізу, редагування, відновлення та
 програмування** чипів акумуляторів Motorola IMPRES — через веб-інтерфейс
 Wi-Fi, USB-клієнт (браузер **або** нативний `.exe`) і OLED/LCD-дисплей з
